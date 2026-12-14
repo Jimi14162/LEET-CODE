@@ -22,6 +22,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/Jimi14162/LEET-CODE/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jimi14162/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/Jimi14162/LEET-CODE/tree/master/1046-last-stone-weight) |
+| [2418-sort-the-people](https://github.com/Jimi14162/LEET-CODE/tree/master/2418-sort-the-people) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Jimi14162/LEET-CODE/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Jimi14162/LEET-CODE/tree/master/3483-unique-3-digit-even-numbers) |
 ## Hash Table
@@ -31,6 +32,7 @@
 | [0621-task-scheduler](https://github.com/Jimi14162/LEET-CODE/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Jimi14162/LEET-CODE/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Jimi14162/LEET-CODE/tree/master/0767-reorganize-string) |
+| [2418-sort-the-people](https://github.com/Jimi14162/LEET-CODE/tree/master/2418-sort-the-people) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Jimi14162/LEET-CODE/tree/master/3483-unique-3-digit-even-numbers) |
 ## Recursion
 |  |
@@ -48,6 +50,7 @@
 | [0692-top-k-frequent-words](https://github.com/Jimi14162/LEET-CODE/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Jimi14162/LEET-CODE/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Jimi14162/LEET-CODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2418-sort-the-people](https://github.com/Jimi14162/LEET-CODE/tree/master/2418-sort-the-people) |
 | [3498-reverse-degree-of-a-string](https://github.com/Jimi14162/LEET-CODE/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
 |  |
@@ -82,6 +85,7 @@
 | [0767-reorganize-string](https://github.com/Jimi14162/LEET-CODE/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/Jimi14162/LEET-CODE/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jimi14162/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [2418-sort-the-people](https://github.com/Jimi14162/LEET-CODE/tree/master/2418-sort-the-people) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Jimi14162/LEET-CODE/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Monotonic Stack
 |  |
