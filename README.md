@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/Jimi14162/LEET-CODE/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/Jimi14162/LEET-CODE/tree/master/0055-jump-game) |
 | [0136-single-number](https://github.com/Jimi14162/LEET-CODE/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jimi14162/LEET-CODE/tree/master/0215-kth-largest-element-in-an-array) |
@@ -215,4 +216,8 @@
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Jimi14162/LEET-CODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/Jimi14162/LEET-CODE/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
