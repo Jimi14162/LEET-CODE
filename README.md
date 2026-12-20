@@ -25,6 +25,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/Jimi14162/LEET-CODE/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jimi14162/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1046-last-stone-weight](https://github.com/Jimi14162/LEET-CODE/tree/master/1046-last-stone-weight) |
+| [1049-last-stone-weight-ii](https://github.com/Jimi14162/LEET-CODE/tree/master/1049-last-stone-weight-ii) |
 | [2418-sort-the-people](https://github.com/Jimi14162/LEET-CODE/tree/master/2418-sort-the-people) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Jimi14162/LEET-CODE/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Jimi14162/LEET-CODE/tree/master/3483-unique-3-digit-even-numbers) |
@@ -75,6 +76,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/Jimi14162/LEET-CODE/tree/master/0055-jump-game) |
 | [0494-target-sum](https://github.com/Jimi14162/LEET-CODE/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Jimi14162/LEET-CODE/tree/master/1049-last-stone-weight-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Jimi14162/LEET-CODE/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Sorting
 |  |
@@ -244,8 +246,10 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Jimi14162/LEET-CODE/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Jimi14162/LEET-CODE/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Jimi14162/LEET-CODE/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Jimi14162/LEET-CODE/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
